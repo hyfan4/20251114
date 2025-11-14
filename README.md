@@ -1,0 +1,2 @@
+- git remove -v
+- rd .git
